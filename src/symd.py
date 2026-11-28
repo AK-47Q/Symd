@@ -7,7 +7,7 @@ def parse_expr(expr):
 
 def main():
     parser = argparse.ArgumentParser(
-        prog="symcli",
+        prog="symd",
         description="Symbolic mathematics CLI"
     )
 
