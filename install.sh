@@ -12,7 +12,7 @@ python -m pip install --user -r "$DIR/requirements.txt"
 
 cat > "$BIN_DIR/symd" <<EOF
 #!/usr/bin/env bash
-exec python "$DIR/symd.py" "\$@"
+exec python "$DIR/src/symd.py" "\$@"
 EOF
 
 chmod +x "$BIN_DIR/symd"
